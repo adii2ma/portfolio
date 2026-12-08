@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aditya Singh — distributed systems</title>
+    <meta
+      name="description"
+      content="Aditya Singh, final-year CS at VIT Vellore. Distributed systems, backend, and benchmarks for AI coding agents at DataCurve."
+    />
+    <meta name="theme-color" content="#f3efe6" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='9' r='3.2' fill='%23e0764c'/%3E%3Ccircle cx='8' cy='22' r='3.2' fill='%23f3efe6'/%3E%3Ccircle cx='24' cy='22' r='3.2' fill='%23f3efe6'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="mark" href="#top">aditya<span>.</span>singh</a>
+      <nav aria-label="Sections">
+        <a href="#work">work</a>
+        <a href="#projects">projects</a>
+        <a href="#stack">stack</a>
+        <a href="#contact">contact</a>
+      </nav>
+      <button id="theme" type="button" aria-label="Switch between light and dark theme">
+        <span aria-hidden="true"></span>
+      </button>
+      <i id="progress" aria-hidden="true"></i>
+    </header>
+
+    <main id="top">
+      <div class="pin">
+      <div class="track">
+      <!-- hero -->
+      <section class="hero">
+        <div class="hero-text">
+          <p class="eyebrow"><i></i>Final year, VIT Vellore · open to full-time roles</p>
+          <h1>
+            Distributed systems, <em>more than anything else</em> in software.
+          </h1>
+          <p class="lede">
+            I'm Aditya. I like the part of engineering where many machines have to behave like
+            one, and keep behaving when one of them stops answering.
+          </p>
+          <p class="lede">
+            Right now I work part-time at
+            <a href="https://datacurve.ai" target="_blank" rel="noreferrer">DataCurve</a>
+            (YC W24), building hard, real-world engineering tasks that frontier labs use to train
+            and test their coding models.
+          </p>
+          <div class="actions">
+            <a
+              class="btn solid"
+              href="https://drive.google.com/file/d/1K0YHNowJrrxYjuyY1NafD5En19GLSM9C/view?usp=sharing"
+              target="_blank"
+              rel="noreferrer"
+              >Résumé <span aria-hidden="true">↗</span></a
+            >
+            <a class="btn" href="https://github.com/adii2ma" target="_blank" rel="noreferrer"
+              >github.com/adii2ma</a
+            >
+          </div>
+        </div>
+
+        <figure class="cluster">
+          <div class="cluster-head">
+            <span>fig. 1 — leader election</span>
+            <span id="cluster-status" role="status">booting</span>
+          </div>
+          <svg id="cluster" viewBox="0 0 400 420" aria-label="Five nodes electing a leader"></svg>
+          <ol id="cluster-log" aria-hidden="true"></ol>
+          <figcaption>
+            Five nodes agreeing on a leader, live in your browser.
+            <b>Click a node to kill it</b> and watch the rest recover. Kill three and nobody can
+            win.
+          </figcaption>
+        </figure>
+        <p class="hint" aria-hidden="true">keep scrolling <span>→</span></p>
+      </section>
+
+      <!-- numbers -->
+      <section class="strip" aria-label="In numbers">
+        <div class="numbers reveal">
+        <div>
+          <b>$20K</b>
+          <span>earned so far building benchmarks at DataCurve</span>
+        </div>
+        <div>
+          <b>10,000+</b>
+          <span>learners using ExamCooker for past papers and quizzes</span>
+        </div>
+        <div>
+          <b>1,000+</b>
+          <span>workers on the plant network my monitor watches at NTPC</span>
+        </div>
+        <div>
+          <b>1</b>
+          <span>patent published, for a pirated-video detection system</span>
+        </div>
+        </div>
+      </section>
+
+      <!-- work -->
+      <section id="work" class="block">
+        <header class="block-head reveal">
+          <span class="num">01</span>
+          <h2>Work</h2>
+        </header>
+
+        <article class="job reveal">
+          <div class="when">Jul 2026 — now<i>current</i></div>
+          <div class="what">
+            <h3>AI Benchmark Engineer <span>DataCurve · Project Olympus · contract</span></h3>
+            <ul>
+              <li>
+                Design repository-level coding benchmarks from production open-source projects, used
+                to evaluate autonomous AI coding agents.
+              </li>
+              <li>
+                Build the Docker environments, reference solutions and hidden JUnit tests behind each
+                task. One benchmark: 1,000+ lines of implementation, 2,500+ lines of tests.
+              </li>
+            </ul>
+            <p class="tags">Java · Docker · JUnit · Git · open-source systems</p>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="when">Dec 2025 — Apr 2026</div>
+          <div class="what">
+            <h3>Contract Developer <span>Tensoic</span></h3>
+            <ul>
+              <li>
+                Built and maintained a production platform for 300+ concurrent users: public content,
+                dashboards, auth, onboarding, admin tools and role-based approvals.
+              </li>
+              <li>
+                Led six developers. Reviewed changes, coordinated releases, kept deployments
+                reliable.
+              </li>
+            </ul>
+            <p class="tags">Next.js · CockroachDB · Prisma · Cloudflare R2 · Resend</p>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="when">Jun 2025 — Jul 2025</div>
+          <div class="what">
+            <h3>SDE Intern <span>NTPC Ltd.</span></h3>
+            <ul>
+              <li>
+                Built a LAN monitoring platform covering 50+ switches that serve 1,000+ workers,
+                replacing costly and unreliable legacy software.
+              </li>
+              <li>
+                Wrote a concurrent Go service for scheduled health checks, status tracking, queued
+                logs and email alerts.
+              </li>
+              <li>
+                Shipped a topology dashboard reachable across the plant LAN. The site team adopted
+                the architecture for ongoing monitoring.
+              </li>
+            </ul>
+            <p class="tags">Go (Fiber) · Redis · Next.js · React Flow · Tailwind</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- projects -->
+      <section id="projects" class="block">
+        <header class="block-head reveal">
+          <span class="num">02</span>
+          <h2>Projects</h2>
+        </header>
+
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project-top">
+              <h3>MARINE</h3>
+              <span class="pill">patent published</span>
+            </div>
+            <p class="project-sum">
+              A distributed microservices system that finds pirated video on the web.
+            </p>
+            <pre aria-label="Pipeline: crawl, Kafka, discover, Kafka, fingerprint match, verdict">
+crawl ─▶ <b>kafka</b> ─▶ discover ─▶ <b>kafka</b> ─▶ match ─▶ verdict
+                                 (tensorflow)</pre>
+            <ul>
+              <li>TensorFlow fingerprint matching cut false positives by 18%.</li>
+              <li>
+                Kafka-based crawling and discovery pipelines process metadata asynchronously.
+              </li>
+            </ul>
+            <p class="tags">Kafka · TensorFlow · Go · Azure VM · Next.js · early 2025</p>
+          </article>
+
+          <article class="project reveal">
+            <div class="project-top">
+              <h3>ExamCooker</h3>
+              <span class="pill">10,000+ learners</span>
+            </div>
+            <p class="project-sum">
+              The past-papers and quiz platform students at VIT actually open before exams.
+            </p>
+            <pre aria-label="Pipeline: upload, S3, SQS, EC2 worker, RAG index, agent">
+upload ─▶ <b>s3</b> ─▶ <b>sqs</b> ─▶ ec2 worker ─▶ rag index ─▶ agent</pre>
+            <ul>
+              <li>Dashboard latency down 40% with Next.js parallel routing.</li>
+              <li>
+                EC2, S3 and SQS pipeline ingests documents asynchronously and indexes them for a RAG
+                agent that answers academic questions in context.
+              </li>
+            </ul>
+            <p class="tags">Next.js · CockroachDB · Prisma · AWS · RAG · TypeScript · 2024</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- stack + recognition -->
+      <section id="stack" class="block">
+        <header class="block-head reveal">
+          <span class="num">03</span>
+          <h2>Stack &amp; record</h2>
+        </header>
+
+        <div class="split">
+          <dl class="stack reveal">
+            <div>
+              <dt>languages</dt>
+              <dd>Go, Python, TypeScript, JavaScript, Java, C, C++</dd>
+            </div>
+            <div>
+              <dt>frameworks</dt>
+              <dd>Next.js, React, Node.js, React Native, Tailwind CSS</dd>
+            </div>
+            <div>
+              <dt>data</dt>
+              <dd>PostgreSQL, MySQL, CockroachDB, Redis</dd>
+            </div>
+            <div>
+              <dt>infra</dt>
+              <dd>Docker, AWS, Linux, GitHub Actions, Prometheus, Grafana, Prisma, GORM</dd>
+            </div>
+            <div>
+              <dt>education</dt>
+              <dd>
+                B.Tech, Computer Science — VIT Vellore, 2023 to now. Specialization in Information
+                Security. CGPA 8.33. UG Research Excellence.
+              </dd>
+            </div>
+          </dl>
+
+          <ul class="record reveal">
+            <li>
+              <b>Patent publication</b>
+              MARINE, a distributed system for pirated-video detection.
+            </li>
+            <li>
+              <b>Hackathons</b>
+              Network Security track winner at DevSoc 2025. Third at SCORE Hack. Best Freshers Award
+              in Cryptic Hunt and Reverse Coding.
+            </li>
+            <li>
+              <b>ACM-VIT advisory board</b>
+              Organized 10+ technical events, maintained backend systems, mentored 100+ students.
+            </li>
+            <li>
+              <b>Google Cybersecurity Specialization</b>
+              Linux security and networking fundamentals.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- contact -->
+      <section id="contact" class="contact reveal">
+        <p class="eyebrow"><i></i>Looking for my first full-time role</p>
+        <h2>Give me a task. <em>I'll let the work make the case.</em></h2>
+        <p class="lede">
+          I want the team where I'll learn fast and grow with the company. I'm not choosing on
+          stipend.
+        </p>
+        <div class="links">
+          <a href="mailto:adityasingh789m@gmail.com"
+            ><span>email</span>adityasingh789m@gmail.com</a
+          >
+          <a href="https://github.com/adii2ma" target="_blank" rel="noreferrer"
+            ><span>github</span>adii2ma ↗</a
+          >
+          <a
+            href="https://drive.google.com/file/d/1K0YHNowJrrxYjuyY1NafD5En19GLSM9C/view?usp=sharing"
+            target="_blank"
+            rel="noreferrer"
+            ><span>résumé</span>one page, PDF ↗</a
+          >
+        </div>
+    <footer class="foot">
+      <span>Aditya Singh · Vellore, India · <span id="clock">--:--</span> IST</span>
+      <span>hand-built, no template</span>
+    </footer>
+      </section>
+      </div>
+      </div>
+    </main>
+
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
